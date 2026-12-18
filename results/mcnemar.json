@@ -1,0 +1,15 @@
+{
+  "table": {
+    "semgrep_correct&llm_correct": 121,
+    "semgrep_correct&llm_incorrect": 32,
+    "semgrep_incorrect&llm_correct": 20,
+    "semgrep_incorrect&llm_incorrect": 47
+  },
+  "discordant_pairs": 52,
+  "exact_binomial_p": 0.12634707581392135,
+  "chi2_continuity_corrected": 2.326923076923077,
+  "chi2_df": 1,
+  "chi2_p": 0.1271529926000142,
+  "accuracy_difference": 0.05454545454545454,
+  "odds_ratio_discordant": 1.6
+}

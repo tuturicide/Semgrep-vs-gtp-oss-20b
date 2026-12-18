@@ -1,0 +1,5 @@
+semgrep==1.187.0
+pandas
+scipy
+statsmodels
+matplotlib

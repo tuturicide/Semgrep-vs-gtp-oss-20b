@@ -1,0 +1,14 @@
+{
+  "_comment": "Accepted CWE IDs per OWASP Benchmark category. A tool's report counts as a positive verdict for a test case only if at least one reported CWE is in the accepted set for that case's category. Applied identically to Semgrep and the LLM. The first ID is the CWE used by expectedresults-1.2.csv; the others are parent/sibling CWEs that tools commonly use for the same weakness.",
+  "cmdi":         [78, 77],
+  "crypto":       [327, 326],
+  "hash":         [328, 327, 916],
+  "ldapi":        [90],
+  "pathtraver":   [22, 23, 36, 73],
+  "securecookie": [614],
+  "sqli":         [89, 564],
+  "trustbound":   [501],
+  "weakrand":     [330, 338],
+  "xpathi":       [643],
+  "xss":          [79, 80]
+}
